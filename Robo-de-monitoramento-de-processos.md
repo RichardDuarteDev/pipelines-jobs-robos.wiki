@@ -3,7 +3,7 @@ Bem-Vindo ao projeto: pipelines-jobs-robos
 Projeto em fase de desenvolvimento
 
 WORKFLOW LÓGICA DE EVENTOS
-![Captura de tela 2025-05-21 163609](https://github.com/user-attachments/assets/f8987cbd-815c-4629-b805-f6720efc02fd)
+![Captura de tela 2025-05-21 164825](https://github.com/user-attachments/assets/21104427-f202-4658-ba3b-968bf7c102f1)
 
 
 
