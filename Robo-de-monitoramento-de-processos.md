@@ -6,11 +6,10 @@ WORKFLOW LÓGICA DE EVENTOS
 
 <p align="center">
   <img 
-    src="src="https://github.com/user-attachments/assets/e3e8cb10-b7d1-424a-bb99-8f29f7c54c61" 
+    src="https://github.com/user-attachments/assets/70b9c226-58ab-4169-addf-c693294240b0" 
     alt="CORRETO" 
     style="max-width: 100%; height: auto;" />
 </p>
-
 
 JOBS 
 
