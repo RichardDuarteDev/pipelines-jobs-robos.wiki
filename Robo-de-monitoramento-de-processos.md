@@ -13,7 +13,11 @@ WORKFLOW LÓGICA DE EVENTOS
 
 JOBS 
 
-<img width="944" height="835" alt="Captura de tela 2025-07-14 201038" src="https://github.com/user-attachments/assets/9ce70832-022b-48f5-ba48-1bacee5b6fd7" />
-
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/9ce70832-022b-48f5-ba48-1bacee5b6fd7" 
+    alt="Captura de tela 2025-07-14 201038" 
+    style="max-width: 600px; width: 100%; height: auto;" />
+</p>
 
 https://youtu.be/lseSDTf1V50?si=wrTsqX3z6YQFmnmG
