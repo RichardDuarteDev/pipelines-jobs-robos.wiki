@@ -4,6 +4,12 @@ Projeto:  Robo de Monitoramento de Serviço / Processos / Conexões
 
 WORKFLOW LÓGICA DE EVENTOS
 
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/a0ddf3cc-3912-41fd-97fe-168f8cd0cd6e" 
+    alt="Captura de tela 2025-07-14 201554" 
+    style="max-width: 100%; height: auto;" />
+</p>
 
 
 <p align="center">
