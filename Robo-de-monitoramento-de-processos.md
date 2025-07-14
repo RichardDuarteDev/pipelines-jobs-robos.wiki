@@ -4,8 +4,11 @@ Projeto:  Robo de Monitoramento de Serviço / Processos / Conexões
 
 WORKFLOW LÓGICA DE EVENTOS
 
-<img width="1919" height="858" alt="Captura de tela 2025-07-14 201554" src="https://github.com/user-attachments/assets/a0ddf3cc-3912-41fd-97fe-168f8cd0cd6e" />
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RichardDuarteDev/pipelines-jobs-robos/main/docs/fluxo-logico.png" style="max-width: 100%; height: auto;">
+</p>
 
 
 JOBS 
