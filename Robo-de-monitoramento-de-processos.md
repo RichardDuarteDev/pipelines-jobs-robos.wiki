@@ -11,7 +11,7 @@ WORKFLOW LÓGICA DE EVENTOS
     style="max-width: 100%; height: auto;" />
 </p>
 
-[![Assista no YouTube a Explicação ](https://img.shields.io/badge/YouTube-Assista-red?logo=youtube)](https://youtu.be/lseSDTf1V50)
+[![Assista no YouTube  a explicação e o fucnionamento pratico!](https://img.youtube.com/vi/lseSDTf1V50/0.jpg)](https://youtu.be/lseSDTf1V50)
 
 Tarefas / Jobs 
 
