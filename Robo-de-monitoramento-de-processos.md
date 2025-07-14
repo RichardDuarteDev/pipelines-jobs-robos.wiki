@@ -10,8 +10,9 @@ WORKFLOW LÓGICA DE EVENTOS
     alt="CORRETO" 
     style="max-width: 100%; height: auto;" />
 </p>
-
-### Assista no YouTube  a explicação e o fucnionamento pratico!
+ 
+Assista no YouTube  a explicação e o fucnionamento pratico!
+Click na imagem
 [![Assista no YouTube  a explicação e o fucnionamento pratico!](https://img.youtube.com/vi/lseSDTf1V50/0.jpg)](https://youtu.be/lseSDTf1V50)
 
 Tarefas / Jobs 
