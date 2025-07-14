@@ -1,14 +1,17 @@
 Bem-Vindo ao projeto: pipelines-jobs-robos 
 
-Projeto em fase de desenvolvimento
+Projeto:  Robo de Monitoramento de Serviço / Processos / Conexões 
 
 WORKFLOW LÓGICA DE EVENTOS
-![Captura de tela 2025-05-21 164825](https://github.com/user-attachments/assets/21104427-f202-4658-ba3b-968bf7c102f1)
+
+<img width="1859" height="851" alt="CORRETO" src="https://github.com/user-attachments/assets/b7775520-ba7d-47d5-a127-cfc0167b1968" />
+
+[![Assista no YouTube](https://img.youtube.com/vi/lseSDTf1V50/0.jpg)](https://youtu.be/lseSDTf1V50)
 
 
+JOBS 
 
-JOBS
-<img width="789" alt="image" src="https://github.com/user-attachments/assets/0e620f98-7802-45d9-b814-d0ea9b60016a" />
+<img width="944" height="835" alt="Captura de tela 2025-07-14 201038" src="https://github.com/user-attachments/assets/9ce70832-022b-48f5-ba48-1bacee5b6fd7" />
 
 
 https://youtu.be/lseSDTf1V50?si=wrTsqX3z6YQFmnmG
